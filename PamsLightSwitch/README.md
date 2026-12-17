@@ -36,4 +36,15 @@ PamsLightSwitch.ino- Main routine.
   Correction for Winter and Summer time (last Sundays in March and October) tried.  
   Saw that it (had worked) was working between visits/travels. 
 
+  <br><br>
+  Groks interpretation of the GitHub repository, reading the .fzz file, requesting a TikZ circuit diagaram schematic and a Tex summary.
+
+<img width="468" height="271" alt="image" src="https://github.com/user-attachments/assets/19de5fda-cf97-4d1f-90da-fa35e788ab76" />
+
+Download zip file of Tex and pdf file [PamsSwitchTex.zip](https://github.com/user-attachments/files/36521244/PamsSwitchTex.zip)  
+
+Stunning what AI can do (would have taken me weeks).  
+
+
+
 

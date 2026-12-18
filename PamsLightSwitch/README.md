@@ -37,11 +37,15 @@ PamsLightSwitch.ino- Main routine.
   Saw that it (had worked) was working between visits/travels. 
 
   <br><br>
-  Groks interpretation of the GitHub repository, reading the .fzz file, requesting a TikZ circuit diagaram schematic and a Tex summary.
+  **Groks interpretation** 
+  <br>
+
+
+of the GitHub repository, reading the .fzz file, requesting a TikZ circuit diagaram schematic, a Tex summary and other alterations.  And tweaks by me.
 
 <img width="468" height="271" alt="image" src="https://github.com/user-attachments/assets/19de5fda-cf97-4d1f-90da-fa35e788ab76" />
 
-Download zip file of Tex and pdf file [PamsSwitchTex.zip](https://github.com/user-attachments/files/36521244/PamsSwitchTex.zip)  
+Download zip file of Tex and pdf file  [PamsSwitchTex.zip](https://github.com/user-attachments/files/36541681/PamsSwitchTex.zip)
 
 Stunning what AI can do (would have taken me weeks).  
 
